@@ -54,5 +54,12 @@
     "password": "00000",
     "expiresAt": "2031-12-09",
     "allowOffline": true
+  },
+  {
+    "id": "242573b7eea02ddf",
+    "username": "SAIFSALER06",
+    "password": "00000",
+    "expiresAt": "2027-01-10",
+    "allowOffline": true
   }
 ]
